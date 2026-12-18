@@ -1,0 +1,20 @@
+{
+  "schema_version": 1,
+  "result_id": "higman",
+  "decision": "accepted",
+  "gate": "Human statement acceptance",
+  "confirmed_on": "2026-12-18",
+  "confirmation": "The project owner confirmed that the main result passed the human statement acceptance gate.",
+  "source": {
+    "repository": "https://github.com/alunik/higman",
+    "revision": "af3262af0f3c7ebd0980a4525ca2b7a07aaa4731",
+    "tag": "v1.0",
+    "paper": "Higman.pdf",
+    "paper_sha256": "5afe06fdb7e69379821ececccfc3b1f1fd0c306821ee1589777d4a80562e78f4",
+    "lean_archive": "Higman-Lean.tar.zst",
+    "lean_archive_sha256": "d560360f5175294817c7b222a381e9dd2a539282082f965cc0048f0163cde098"
+  },
+  "main_statement": "Higman.forty",
+  "scope": "The formal statement of the counterexample at n = 40 passed human review. No single polynomial in q counts the conjugacy classes of the full unitriangular group U₄₀(q) over all finite fields.",
+  "limits": "This decision concerns the correspondence between the main Lean statement and Higman’s question. Technical proof checks, peer review of the manuscript and priority are separate matters."
+}

@@ -4,6 +4,8 @@
 
 Does a single polynomial in $q$ count the conjugacy classes of $U_n(q)$ over all finite fields? The answer is no at $n=40$. The smallest counterexample remains open. We also prove that $\log_q k_n(q)/n^2$ tends to $1/12$ uniformly in $q$, and that at most 346 nonnegative integers $n$ admit such a polynomial.
 
+The counterexample at $n=40$ passed the [human statement acceptance gate](acceptance.json). The decision was confirmed on 18 December 2026.
+
 Section 2 of the [paper](Higman.pdf) describes the work of the AI agents, the mathematical sources and the scope of verification.
 
 ---
